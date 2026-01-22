@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AL FURSAN CONTRACTING LLC | شركة مقاولات دبي</title>
+    <meta name="description" content="شركة الفرسان للمقاولات LLC - مقاولات عامة، تشطيبات فاخرة، ترميم مباني في دبي. اتصل الآن +971 52 485 2148">
+    <meta name="keywords" content="مقاولات دبي, شركة مقاولات, ترميم مباني, تشطيبات فاخرة, contracting dubai">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* ===== متغيرات الألوان ===== */
+        :root {
+            --gold: #D4AF37;
+            --navy: #1B365D;
+            --light-gray: #F8F9FA;
+            --dark: #2C3E50;
+            --white: #FFFFFF;
+            --shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        /* ===== إعدادات عامة ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            line-height: 1.7;
+            color: var(--dark);
+            direction: rtl;
+            scroll-behavior: smooth;
+            background: var(--light-gray);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ===== شريط التنقل ===== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow);
+            z-index: 1000;
+            transition: all 0.3s;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--gold);
+        }
+
+        .logo span {
+            color: var(--navy);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            transition: all 0.3s;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            background: var(--gold);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        /* ===== قسم البطل ===== */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(135deg, rgba(27, 54, 93, 0.9), rgba(212, 175, 55, 0.3)),
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect fill="%231B365D" width="1200" height="800"/><g fill="%23D4AF37" opacity="0.05"><rect x="100" y="100" width="200" height="120"/><rect x="350" y="150" width="180" height="200"/><rect x="580" y="80" width="220" height="160"/><rect x="850" y="120" width="190" height="140"/></g></svg>');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23F8F9FA" fill-opacity="1" d="M0,224L48,218.7C96,213,192,203,288,181.3C384,160,480,128,576,128C672,128,768,160,864,181.3C960,203,1056,213,1152,208C1248,203,1344,181,1392,170.7L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+            background-size: cover;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 1s ease;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero-content p {
+            font-size: 1.8rem;
+            margin-bottom: 2.5rem;
+            animation: fadeInUp 1s ease 0.2s;
+            animation-fill-mode: both;
+        }
+
+        /* ===== الأزرار ===== */
+        .cta-button {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--white);
+            padding: 1rem 2.5rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+            animation: fadeInUp 1s ease 0.4s;
+            animation-fill-mode: both;
+        }
+
+        .cta-button:hover {
+            background: var(--navy);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(27, 54, 93, 0.4);
+        }
+
+        /* ===== الأقسام العامة ===== */
+        section {
+            padding: 5rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--navy);
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--gold);
+            margin: 1rem auto;
+            border-radius: 2px;
+        }
+
+        /* ===== نقاط القوة ===== */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .feature-card {
+            background: var(--white);
+            padding: 2.5rem 2rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: all 0.3s;
+            border-top: 5px solid var(--gold);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+
+        .feature-icon {
+            font-size: 3.5rem;
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+        }
+
+        .feature-card h3 {
+            color: var(--navy);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        /* ===== الخدمات ===== */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: all 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+
+        .service-image {
+            height: 200px;
+            background: linear-gradient(45deg, var(--navy), var(--gold));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 3.5rem;
+        }
+
+        .service-content {
+            padding: 2rem;
+        }
+
+        .service-content h3 {
+            color: var(--navy);
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+
+        /* ===== المشاريع ===== */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .project-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: all 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-image {
+            height: 250px;
+            background: linear-gradient(135deg, var(--navy), var(--gold));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 3rem;
+        }
+
+        /* ===== من نحن ===== */
+        .about-content {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            margin-bottom: 3rem;
+        }
+
+        .about-content h2 {
+            color: var(--navy);
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .about-content p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        /* ===== نموذج الاتصال ===== */
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .contact-form {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+            color: var(--navy);
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: 'Tajawal', sans-serif;
+            transition: all 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+        }
+
+        .map-container {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            height: 100%;
+            min-height: 500px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 500px;
+            border: none;
+        }
+
+        .contact-info-box {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            margin-bottom: 2rem;
+        }
+
+        .contact-info-box h3 {
+            color: var(--navy);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .contact-info-box p {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.8rem;
+        }
+
+        /* ===== التذييل ===== */
+        .footer {
+            background: var(--navy);
+            color: var(--white);
+            padding: 3rem 0 1rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+
+        .footer-section a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--gold);
+        }
+
+        /* ===== زر واتساب الطائر ===== */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 25px;
+            left: 25px;
+            background: #25D366;
+            color: var(--white);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            text-decoration: none;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5);
+            transition: all 0.3s;
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            animation: none;
+        }
+
+        /* ===== الحركات ===== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5);
+            }
+            50% {
+                box-shadow: 0 5px 30px rgba(37, 211, 102, 0.8);
+            }
+            100% {
+                box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5);
+            }
+        }
+
+        /* ===== التصميم المتجاوب ===== */
+        @media (max-width: 768px) {
+            .nav-menu {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-content p {
+                font-size: 1.3rem;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                font-size: 1.5rem;
+            }
+        }
+
+        /* ===== إخفاء الأقسام ===== */
+        .section {
+            display: none;
+        }
+
+        .section.active {
+            display: block;
+        }
+    </style>
+<base target="_blank">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">AL FURSAN <span>CONTRACTING LLC</span></div>
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link active" data-section="home">الرئيسية</a></li>
+                <li><a href="#" class="nav-link" data-section="about">من نحن</a></li>
+                <li><a href="#" class="nav-link" data-section="services">خدماتنا</a></li>
+                <li><a href="#" class="nav-link" data-section="projects">مشاريعنا</a></li>
+                <li><a href="#" class="nav-link" data-section="contact">اتصل بنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- الصفحة الرئيسية -->
+    <section id="home" class="section active">
+        <div class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>بناء مستقبل دبي معًا</h1>
+                    <p>شركاؤك في البناء والتميز</p>
+                    <a href="#" class="cta-button" onclick="showSection('contact')">ابدأ مشروعك الآن</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- نقاط القوة -->
+        <div class="container">
+            <h2 class="section-title">لماذا تختار الفرسان؟</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⏰</div>
+                    <h3>الالتزام بالمواعيد</h3>
+                    <p>نلتزم بتسليم المشاريع في الوقت المحدد دون تأخير</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⭐</div>
+                    <h3>الجودة العالية</h3>
+                    <p>نستخدم أفضل المواد والتقنيات الحديثة لضمان الجودة</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👷</div>
+                    <h3>فريق مهندسين متخصص</h3>
+                    <p>فريقنا يتمتع بخبرة واسعة في مجال المقاولات بدبي</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏗️</div>
+                    <h3>أفضل المواد</h3>
+                    <p>نختار المواد بعناية لضمان متانة البناء وجماله</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- خدمات سريعة -->
+        <div class="container" style="margin-top: 5rem;">
+            <h2 class="section-title">خدماتنا</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image"><i class="fas fa-building"></i></div>
+                    <div class="service-content">
+                        <h3>المقاولات العامة</h3>
+                        <p>خدمات تشييد شاملة لمشاريع سكنية وتجارية</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image"><i class="fas fa-paint-brush"></i></div>
+                    <div class="service-content">
+                        <h3>التصميم الداخلي</h3>
+                        <p>تصاميم داخلية فاخرة وعصرية</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image"><i class="fas fa-tools"></i></div>
+                    <div class="service-content">
+                        <h3>ترميم المباني</h3>
+                        <p>إعادة الحياة للمباني بأحدث التقنيات</p>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="#" class="cta-button" onclick="showSection('services')">عرض جميع الخدمات</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- من نحن -->
+    <section id="about" class="section">
+        <div style="padding-top: 100px;">
+            <div class="container">
+                <h2 class="section-title">من نحن</h2>
+                <div class="about-content">
+                    <h2>رؤيتنا</h2>
+                    <p>أن نكون الشركة الرائدة في مجال المقاولات بدبي، نحوّل الأفكار الهندسية إلى واقع ملموس، ونساهم في بناء مستقبل مدينة دبي الحديثة من خلال مشاريعنا المبتكرة والمتميزة.</p>
+                    
+                    <h2>رسالتنا</h2>
+                    <p>نسعى لتقديم خدمات مقاولات عالية الجودة تتجاوز توقعات عملائنا، من خلال فريق متخصص يمتلك خبرة واسعة في السوق الإماراتي، وباتباع أعلى معايير الجودة والسلامة المهنية.</p>
+                </div>
+
+                <h2 class="section-title">قيمنا الأساسية</h2>
+                <div class="features-grid">
+                    <div class="feature-card"><div class="feature-icon">🤝</div><h3>الثقة</h3><p>نبني علاقات طويلة مبنية على الثقة المتبادلة</p></div>
+                    <div class="feature-card"><div class="feature-icon">⭐</div><h3>الجودة</h3><p>لا نرضى إلا بأعلى معايير الجودة</p></div>
+                    <div class="feature-card"><div class="feature-icon">📅</div><h3>الالتزام</h3><p>نلتزم بالمواعيد والمواصفات المتفق عليها</p></div>
+                    <div class="feature-card"><div class="feature-icon">👔</div><h3>الاحترافية</h3><p>نقوم بعملنا بأعلى درجات الاحترافية</p></div>
+                </div>
+
+                <h2 class="section-title" style="margin-top: 4rem;">فريقنا المتخصص</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-image"><i class="fas fa-user-tie"></i></div>
+                        <div class="service-content">
+                            <h3>المهندسون الاستشاريون</h3>
+                            <p>أفضل المهندسين المتخصصين في مجالات البناء</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-image"><i class="fas fa-hard-hat"></i></div>
+                        <div class="service-content">
+                            <h3>المشرفون الفنيون</h3>
+                            <p>خبرة طويلة في إدارة وتنفيذ المشاريع</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-image"><i class="fas fa-users"></i></div>
+                        <div class="service-content">
+                            <h3>فريق العمالة الماهرة</h3>
+                            <p>مدربون على أحدث التقنيات</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الخدمات -->
+    <section id="services" class="section">
+        <div style="padding-top: 100px;">
+            <div class="container">
+                <h2 class="section-title">خدماتنا المهنية</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-image"><i class="fas fa-building"></i></div>
+                        <div class="service-content">
+                            <h3>المقاولات العامة والتشييد</h3>
+                            <p>نقدم خدمات المقاولات العامة الشاملة لمشاريع السكنية والتجارية، بدءاً من التخطيط حتى التسليم النهائي</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-image"><i class="fas fa-paint-brush"></i></div>
+                        <div class="service-content">
+                            <h3>التصميم الداخلي والتنفيذ</h3>
+                            <p>نحوّل أفكارك إلى واقع مع تصاميم داخلية فاخرة وعصرية، مع اختيار أفضل المواد والمفروشات</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-image"><i class="fas fa-tools"></i></div>
+                        <div class="service-content">
+                            <h3>ترميم وتجديد المباني</h3>
+                            <p>نعيد الحياة للمباني القديمة بأحدث التقنيات وأفضل المواد، مع الحفاظ على الطابع الأصلي</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-image"><i class="fas fa-star"></i></div>
+                        <div class="service-content">
+                            <h3>أعمال التشطيبات الفاخرة</h3>
+                            <p>تشطيبات ذات جودة عالية تضفي لمسة فخمة على المبنى، مع استخدام أفضل أنواع الديكورات</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-image"><i class="fas fa-project-diagram"></i></div>
+                        <div class="service-content">
+                            <h3>إدارة المشاريع</h3>
+                            <p>إدارة احترافية للمشاريع بدءاً من التخطيط، المتابعة، حتى التسليم في الموعد المحدد</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-image"><i class="fas fa-shield-alt"></i></div>
+                        <div class="service-content">
+                            <h3>الصيانة والضمان</h3>
+                            <p>خدمات صيانة دورية وضمان شامل على جميع أعمالنا لضمان رضا العملاء</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- المشاريع -->
+    <section id="projects" class="section">
+        <div style="padding-top: 100px;">
+            <div class="container">
+                <h2 class="section-title">معرض مشاريعنا</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image"><i class="fas fa-home"></i></div>
+                        <div class="service-content">
+                            <h3>فيلا سكنية فاخرة - البرشاء</h3>
+                            <p><strong>نوع المشروع:</strong> سكني</p>
+                            <p>فيلا بتصميم عصري وخدمات متكاملة، تم تنفيذ جميع أعمال المقاولات والتشطيبات</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image"><i class="fas fa-store"></i></div>
+                        <div class="service-content">
+                            <h3>مجمع تجاري - وسط مدينة دبي</h3>
+                            <p><strong>نوع المشروع:</strong> تجاري</p>
+                            <p>مجمع تجاري متعدد الاستخدامات بتقنيات ذكية ومواصفات عالمية</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image"><i class="fas fa-building"></i></div>
+                        <div class="service-content">
+                            <h3>برج مكاتب - شارع الشيخ زايد</h3>
+                            <p><strong>نوع المشروع:</strong> إداري</p>
+                            <p>برج مكاتب بتقنيات ذكية، تم تنفيذ جميع أعمال الإنشاء والتشطيبات الداخلية</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image"><i class="fas fa-utensils"></i></div>
+                        <div class="service-content">
+                            <h3>مطعم فاخر - جميرا</h3>
+                            <p><strong>نوع المشروع:</strong> تجاري</p>
+                            <p>تصميم وتنفيذ مطعم بتصميم داخلي فريد وفاخر</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image"><i class="fas fa-hotel"></i></div>
+                        <div class="service-content">
+                            <h3>فندق 5 نجوم - دبي مارينا</h3>
+                            <p><strong>نوع المشروع:</strong> فندقي</p>
+                            <p>أعمال ترميم وتجديد لفندق فاخر مع الحفاظ على الطابع المعماري</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image"><i class="fas fa-store"></i></div>
+                        <div class="service-content">
+                            <h3>محل تجاري - مول الإمارات</h3>
+                            <p><strong>نوع المشروع:</strong> تجاري</p>
+                            <p>تنفيذ وتشطيب محل تجاري مع أحدث الديكورات والإضاءة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- اتصل بنا -->
+    <section id="contact" class="section">
+        <div style="padding-top: 100px;">
+            <div class="container">
+                <h2 class="section-title">تواصل معنا</h2>
+                
+                <div class="contact-info-box">
+                    <h3><i class="fas fa-info-circle"></i> معلومات الاتصال</h3>
+                    <p><i class="fas fa-building"></i> <strong>اسم الشركة:</strong> AL FURSAN CONTRACTING LLC</p>
+                    <p><i class="fas fa-map-marker-alt"></i> <strong>العنوان:</strong> Al Diyafa Building - 188 Al Mankhool Rd - الحضيبة - دبي - الإمارات العربية المتحدة</p>
+                    <p><i class="fas fa-phone"></i> <strong>الهاتف:</strong> <a href="tel:+971524852148" style="color: var(--gold);">+971 52 485 2148</a></p>
+                    <p><i class="fab fa-whatsapp"></i> <strong>واتساب:</strong> <a href="https://wa.me/971524852148" style="color: var(--gold);" target="_blank">اضغط للمحادثة</a></p>
+                    <p><i class="fas fa-clock"></i> <strong>ساعات العمل:</strong> السبت - الخميس: 8:00 ص - 6:00 م | الجمعة: مغلق</p>
+                </div>
+
+                <div class="contact-container">
+                    <div class="contact-form">
+                        <h3 style="color: var(--navy); margin-bottom: 1.5rem;">أرسل لنا رسالة</h3>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">الاسم الكامل *</label>
+                                <input type="text" id="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">البريد الإلكتروني *</label>
+                                <input type="email" id="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">رقم الهاتف *</label>
+                                <input type="tel" id="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">موضوع الرسالة *</label>
+                                <input type="text" id="subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">تفاصيل المشروع *</label>
+                                <textarea id="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="cta-button" style="width: 100%;">إرسال الرسالة</button>
+                        </form>
+                    </div>
+
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3608.5653828818955!2d55.28757247588009!3d25.260758632947186!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f434491bc6507%3A0x6c0c3c2b3e6f3c2e!2zQWwgRGl5YWZhIEJ1aWxkaW5nIC0gMTg4IEFsIE1hbmtob29sIFJkIC0g2KfYt9mK2K8t2KfZhNi52YTYp9mGINi32YjYqtmK2K_YqSA2OTE2NiDZiNin2YTYudmE2KfZhg!5e0!3m2!1sen!2sae!4v1234567890123" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AL FURSAN CONTRACTING LLC</h3>
+                    <p>شركاؤك في البناء والتميز بدبي</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <p><a href="#" onclick="showSection('services')">خدماتنا</a></p>
+                    <p><a href="#" onclick="showSection('projects')">مشاريعنا</a></p>
+                    <p><a href="#" onclick="showSection('about')">من نحن</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <p><a href="tel:+971524852148">📞 +971 52 485 2148</a></p>
+                    <p><a href="https://wa.me/971524852148" target="_blank">📱 واتساب</a></p>
+                </div>
+            </div>
+            <hr style="margin: 2rem 0; opacity: 0.3;">
+            <p>&copy; 2024 AL FURSAN CONTRACTING LLC. جميع الحقوق محفوظة.</p>
+            <p style="margin-top: 1rem; font-size: 0.9rem;">📍 Al Diyafa Building - 188 Al Mankhool Rd - الحضيبة - دبي</p>
+        </div>
+    </footer>
+
+    <!-- زر واتساب الطائر -->
+    <a href="https://wa.me/971524852148" class="whatsapp-float" target="_blank" title="تواصل عبر واتساب">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script>
+        // تغيير الأقسام
+        function showSection(sectionName) {
+            // إخفاء جميع الأقسام
+            document.querySelectorAll('.section').forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // إظهار القسم المطلوب
+            document.getElementById(sectionName).classList.add('active');
+            
+            // تحديث الروابط النشطة
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('data-section') === sectionName) {
+                    link.classList.add('active');
+                }
+            });
+            
+            // التمرير للأعلى
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // إضافة حدث النقر لروابط التنقل
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const section = this.getAttribute('data-section');
+                showSection(section);
+            });
+        });
+
+        // إرسال نموذج الاتصال
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // جمع البيانات
+            const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                subject: document.getElementById('subject').value,
+                message: document.getElementById('message').value
+            };
+            
+            // محاكاة إرسال النموذج
+            alert('شكراً لك ' + formData.name + '! تم استلام رسالتك بنجاح. سنتواصل معك خلال 24 ساعة على ' + formData.phone);
+            
+            // مسح النموذج
+            this.reset();
+            
+            // فتح واتساب مباشرة
+            const whatsappMessage = `الاسم: ${formData.name}%0البريد: ${formData.email}%0الهاتف: ${formData.phone}%0الموضوع: ${formData.subject}%0الرسالة: ${formData.message}`;
+            window.open(`https://wa.me/971524852148?text=${whatsappMessage}`, '_blank');
+        });
+
+        // تأثير شريط التنقل عند التمرير
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+                navbar.style.boxShadow = '0 2px 20px rgba(0,0,0,0.1)';
+            } else {
+                navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+                navbar.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+            }
+        });
+
+        // تحميل الصفحة
+        window.addEventListener('load', function() {
+            document.body.style.opacity = '1';
+        });
+
+        // إخفاء الموقع أثناء التحميل
+        document.body.style.opacity = '0';
+        document.body.style.transition = 'opacity 0.5s';
+    </script>
+</body>
+</html>
